@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "item-camera",
+      "description": "A modern digital camera on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYW1lcmF8ZW58MHx8fHwxNzY0MzkyNzA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camera"
+    },
+    {
+      "id": "item-projector",
+      "description": "A small portable projector.",
+      "imageUrl": "https://images.unsplash.com/photo-1589113050289-1c654e7e305d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9qZWN0b3J8ZW58MHx8fHwxNzY0MzkzMDkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "projector"
+    },
+    {
+      "id": "item-soldering-iron",
+      "description": "A soldering iron kit.",
+      "imageUrl": "https://images.unsplash.com/photo-1676630444903-163fe485c5d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2xkZXJpbmclMjBpcm9ufGVufDB8fHx8MTc2NDQwNzA0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldering iron"
+    },
+    {
+      "id": "item-sports-ball",
+      "description": "A collection of sports balls.",
+      "imageUrl": "https://images.unsplash.com/photo-1760177379323-2b22f8d41707?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcG9ydHMlMjBiYWxsfGVufDB8fHx8MTc2NDQwNzA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports ball"
+    },
+    {
+      "id": "item-books",
+      "description": "A stack of textbooks.",
+      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib29rc3xlbnwwfHx8fDE3NjQzOTQyODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "books"
+    },
+    {
+      "id": "item-drone",
+      "description": "A quadcopter drone.",
+      "imageUrl": "https://images.unsplash.com/photo-1520870121499-7dddb6ccbcde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkcm9uZXxlbnwwfHx8fDE3NjQzOTMwOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone"
+    },
+    {
+      "id": "hero-image",
+      "description": "A bustling college campus scene.",
+      "imageUrl": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xsZWdlJTIwY2FtcHVzfGVufDB8fHx8MTc2NDM5MDE1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "college campus"
+    }
+  ]
 }
